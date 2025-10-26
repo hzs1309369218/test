@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="5f25b10d-2fd2-4968-ad44-61be1b030a8b" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectId" id="2LPUyu6wAzHaUrnipI4Lx0tCyMu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="settings.editor.selected.configurable" value="com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5f25b10d-2fd2-4968-ad44-61be1b030a8b" name="Default Changelist" comment="" />
+      <created>1675772468930</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1675772468930</updated>
+      <workItem from="1675772477471" duration="3974000" />
+      <workItem from="1676863420985" duration="947000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="420" y="138" key="FileChooserDialogImpl" timestamp="1675777564630">
+      <screen x="0" y="0" width="1280" height="760" />
+    </state>
+    <state x="420" y="138" key="FileChooserDialogImpl/0.0.1280.760@0.0.1280.760" timestamp="1675777564630" />
+    <state x="143" y="25" key="SettingsEditor" timestamp="1675772503918">
+      <screen x="0" y="0" width="1280" height="760" />
+    </state>
+    <state x="143" y="25" key="SettingsEditor/0.0.1280.760@0.0.1280.760" timestamp="1675772503918" />
+    <state x="321" y="265" width="626" height="359" key="find.popup" timestamp="1675775601254">
+      <screen x="0" y="0" width="1280" height="760" />
+    </state>
+    <state x="321" y="265" width="626" height="359" key="find.popup/0.0.1280.760@0.0.1280.760" timestamp="1675775601254" />
+  </component>
+</project>

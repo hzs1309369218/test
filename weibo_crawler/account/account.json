@@ -1,0 +1,10 @@
+{
+  "cookies": [
+    "SUB=_2A25F-Ny7DeRhGeFL4lUW-CnPyjqIHXVndFBzrDV_PUNbm9AYLUHRkW9NfWnq5mpKVNIcKW-Fs6OeBFxY3V0iOXz9; ",
+    "SUBP=0033WrSXqPxfM725Ws9jqgMF55529P9D9WFaKFSjj9OiLxb2N7NHxe.q5JpX5KzhUgL.FoMf1KMN1hM0eKq2dJLoIpyeIPxXds-LxK-LBKqLBKBLxK-LBKqLBKBt"
+  ],
+  "proxies": [
+    ["182.34.33.70", 9999]
+  ],
+  "test": ""
+}
